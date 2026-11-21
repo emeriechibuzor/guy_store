@@ -53,7 +53,7 @@ export default function Home() {
           <div className="visit-details">
             <div className="visit-detail">
               <h3>Address</h3>
-              <address>16083 Hurontario St.<br />Caledon Village, ON, L7C 2G6</address>
+              <address>572 King St,<br />Welland, ON L3B 3L3, Canada</address>
             </div>
             <div className="visit-detail">
               <h3>Email</h3>
