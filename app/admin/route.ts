@@ -50,11 +50,11 @@ const NOTES: Record<string, [string, string]> = {
   bad: ["err", "Wrong username or password."],
   save: [
     "err",
-    "Could not save. Check that GITHUB_TOKEN is set in Vercel and has Contents: Read and write access to this repo.",
+    "Could not save. Check that GITHUB_TOKEN is set in your hosting settings and has Contents: Read and write access to this repo.",
   ],
   deploying: [
     "info",
-    "Saved. Vercel is redeploying now. The change goes live in about a minute.",
+    "Saved. Console is redeploying now. The change goes live in about a minute.",
   ],
 };
 
@@ -78,7 +78,7 @@ export async function GET(req: NextRequest) {
   const on = saved === "on"; // the state the next click will change
   const pending =
     saved !== live
-      ? `<p class="info">Switching to ${saved.toUpperCase()}. Vercel is deploying. Refresh in a minute.</p>`
+      ? `<p class="info">Switching to ${saved.toUpperCase()}. Console is deploying. Refresh in a minute.</p>`
       : "";
   return page(`<h1>Site control</h1>
 <p>The site is <span class="${live === "on" ? "on" : "off"}">${live === "on" ? "ON" : "OFF"}</span>.
